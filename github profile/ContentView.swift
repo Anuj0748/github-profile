@@ -32,7 +32,7 @@ struct ContentView: View {
 
             // App Heading
 
-            Text("GitHub Profile Finder")
+            Text("GitHub Profile Finder version 2  ")
                 .font(.largeTitle)
                 .bold()
 
